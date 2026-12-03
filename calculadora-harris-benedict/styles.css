@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #edf3ee;
+    color: #333333;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    color: #285e46;
+    font-size: 28px;
+    text-align: center;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b6c8bc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+label[for="peso"],
+label[for="altura"],
+label[for="edad"],
+label[for="actividad"] {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+button{
+    background-color:#39795c;
+    color: white;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius:8px;
+    font-size:16px;
+    cursor: pointer;
+    margin-top: 20px;
+
+
+}
+
+h1 {
+    color: green;
+}
+
+input[type="number"], select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b6c8bc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.contenedor {
+    background-color: white;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+    background-color: #285e46;
+}
+
+#resultado {
+    color: #285e46;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 25px;
+
+}

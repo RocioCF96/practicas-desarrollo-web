@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Harris-Benedict</title>
+</head>
+
+<body>
+
+    <h1>Calculadora de requerimientos energéticos</h1>
+    <label for="peso">Peso (kg):</label>
+    <input type="number" id="peso">
+
+    <label for="altura">Altura (cm):</label>
+    <input type="number" id="altura">
+
+    <label for="edad">Edad (años):</label>
+    <input type="number" id="edad">
+
+    <label>Sexo:</label>
+
+    <input type="radio" name="sexo" id="mujer" value="mujer">
+    <label for="mujer">Mujer</label>
+
+    <input type="radio" name="sexo" id="hombre" value="hombre">
+    <label for="hombre">Hombre</label>
+
+    <label for="actividad">Actividad física:</label>
+
+    <select id="actividad">
+    <option value="1.2">Sedentaria</option>
+    <option value="1.375">Ligera</option>
+    <option value="1.55">Moderada</option>
+    <option value="1.725">Intensa</option>
+    <option value="1.9">Muy intensa</option>
+    </select>
+
+    <button>Calcular calorías</button>
+
+    <p id="resultado"></p>
+
+</body>
+
+</html>

@@ -1,44 +1,52 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculadora Harris-Benedict</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-     <div class="contenedor"></div>
-    <h1>Calculadora de requerimientos energéticos</h1>
-    <label for="peso">Peso (kg):</label>
-    <input type="number" id="peso">
 
-    <label for="altura">Altura (cm):</label>
-    <input type="number" id="altura">
+    <div class="contenedor">
 
-    <label for="edad">Edad (años):</label>
-    <input type="number" id="edad">
+        <h1>Calculadora de requerimientos energéticos</h1>
 
-    <label>Sexo:</label>
+        <label for="peso">Peso (kg):</label>
+        <input type="number" id="peso">
 
-    <input type="radio" name="sexo" id="mujer" value="mujer">
-    <label for="mujer">Mujer</label>
+        <label for="altura">Altura (cm):</label>
+        <input type="number" id="altura">
 
-    <input type="radio" name="sexo" id="hombre" value="hombre">
-    <label for="hombre">Hombre</label>
+        <label for="edad">Edad (años):</label>
+        <input type="number" id="edad">
 
-    <label for="actividad">Actividad física:</label>
+        <p>Sexo:</p>
 
-    <select id="actividad">
-    <option value="1.2">Sedentaria</option>
-    <option value="1.375">Ligera</option>
-    <option value="1.55">Moderada</option>
-    <option value="1.725">Intensa</option>
-    <option value="1.9">Muy intensa</option>
-    </select>
+        <input type="radio" name="sexo" id="mujer" value="mujer">
+        <label for="mujer">Mujer</label>
 
-    <button>Calcular calorías</button>
+        <input type="radio" name="sexo" id="hombre" value="hombre">
+        <label for="hombre">Hombre</label>
 
-    <p id="resultado"></p>
+        <label for="actividad">Actividad física:</label>
+
+        <select id="actividad">
+            <option value="1.2">Sedentaria</option>
+            <option value="1.375">Ligera</option>
+            <option value="1.55">Moderada</option>
+            <option value="1.725">Intensa</option>
+            <option value="1.9">Muy intensa</option>
+        </select>
+
+        <button>Calcular calorías</button>
+
+        <p id="resultado"></p>
+
+    </div>
 
 </body>
 

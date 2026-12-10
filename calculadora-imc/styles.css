@@ -41,3 +41,9 @@ button:hover {
     font-weight: bold;
     color: #20594e;
 }
+
+#resultado {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}

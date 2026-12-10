@@ -1,11 +1,24 @@
+
 function calcularIMC() {
+
     let peso = Number(document.getElementById("peso").value);
     let altura = Number(document.getElementById("altura").value);
-    let resultado = document.getElementById("resultado");
 
-    if (peso <= 0 || altura <= 0) {
-        resultado.textContent = "Introduce un peso y una altura válidos.";
-        resultado.style.color = "black";
+    let resultado = document.getElementById("resultado");
+    let mensajeIMC = document.getElementById("mensajeIMC");
+    let valorIMC = document.getElementById("valorIMC");
+    let interpretacionIMC = document.getElementById("interpretacionIMC");
+
+    resultado.hidden = false;
+
+    if (!Number.isFinite(peso) || !Number.isFinite(altura)
+        || peso <= 0 || altura <= 0) {
+
+        resultado.className = "resultado error";
+        mensajeIMC.textContent = "Introduce un peso y una altura válidos.";
+        valorIMC.textContent = "";
+        interpretacionIMC.textContent = "";
+
         return;
     }
 
@@ -14,28 +27,28 @@ function calcularIMC() {
     let imc = peso / (altura ** 2);
 
     let interpretacion;
-    let color;
+    let clase;
 
     if (imc < 18.5) {
         interpretacion = "Bajo peso";
-        color = "blue";
+        clase = "bajo-peso";
 
     } else if (imc < 25) {
         interpretacion = "Peso normal";
-        color = "green";
+        clase = "normal";
 
     } else if (imc < 30) {
         interpretacion = "Sobrepeso";
-        color = "orange";
+        clase = "sobrepeso";
 
     } else {
         interpretacion = "Obesidad";
-        color = "red";
+        clase = "obesidad";
     }
 
-    resultado.textContent =
-        "Tu IMC es: " + imc.toFixed(2) +
-        " - Interpretación: " + interpretacion;
+    resultado.className = "resultado " + clase;
 
-    resultado.style.color = color;
+    mensajeIMC.textContent = "Tu IMC es";
+    valorIMC.textContent = imc.toFixed(2);
+    interpretacionIMC.textContent = interpretacion;
 }

@@ -11,6 +11,23 @@ function calcularIMC() {
     altura = altura / 100;
 
     let imc = peso / (altura ** 2);
-  document.getElementById("resultado").textContent =
-    "Tu IMC es: " + imc.toFixed(2);
+
+    let interpretacion;
+
+    if (imc < 18.5) {
+        interpretacion = "Bajo peso";
+
+    } else if (imc < 25) {
+        interpretacion = "Peso normal";
+
+    } else if (imc < 30) {
+        interpretacion = "Sobrepeso";
+
+    } else {
+        interpretacion = "Obesidad";
+    }
+
+    document.getElementById("resultado").textContent =
+        "Tu IMC es: " + imc.toFixed(2) +
+        " - Interpretación: " + interpretacion;
 }

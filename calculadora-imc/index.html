@@ -1,27 +1,74 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculadora de IMC</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Calculadora de IMC</h1>
+    <div class="container">
 
-    <p>Calcula tu índice de masa corporal.</p>
+        <h1>Calculadora de IMC</h1>
 
-    <label for="peso">Peso (kg):</label>
-    <input type="number" id="peso">
+        <p class="subtitulo">
+            Conoce tu índice de masa corporal
+        </p>
 
-    <label for="altura">Altura (cm):</label>
-    <input type="number" id="altura">
+        <label for="peso">Peso (kg)</label>
+        <input type="number" id="peso" placeholder="Ejemplo: 60">
 
-   <button onclick="calcularIMC()">Calcular IMC</button>
+        <label for="altura">Altura (cm)</label>
+        <input type="number" id="altura" placeholder="Ejemplo: 165">
 
-    <p id="resultado"></p>
-    
+        <button onclick="calcularIMC()">Calcular IMC</button>
+
+        <div id="resultado" class="resultado" aria-live="polite" hidden>
+            <p id="mensajeIMC"></p>
+            <p id="valorIMC"></p>
+            <p id="interpretacionIMC"></p>
+        </div>
+
+        <div class="rangos">
+            <div class="bajo-peso">
+                Bajo peso
+                <small>Menos de 18,5</small>
+            </div>
+
+            <div class="normal">
+                Peso normal
+                <small>18,5 - menos de 25</small>
+            </div>
+
+            <div class="sobrepeso">
+                Sobrepeso
+                <small>25 - menos de 30</small>
+            </div>
+
+            <div class="obesidad">
+                Obesidad
+                <small>30 o más</small>
+            </div>
+        </div>
+
+        <p class="aviso">
+            El IMC es un indicador orientativo para adultos.
+            No distingue entre masa muscular y grasa corporal,
+            no es adecuado durante el embarazo y no sustituye
+            una valoración nutricional individualizada.
+        </p>
+
+        <footer>
+            Desarrollado por Rocío Campos |
+            Desarrollo Web y Dietética
+        </footer>
+
+    </div>
+
     <script src="script.js"></script>
+
 </body>
 </html>

@@ -1,54 +1,91 @@
 
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calculadora Harris-Benedict</title>
+    <title>Calculadora de Harris-Benedict</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-    <div class="contenedor">
+    <div class="container">
 
-        <h1>Calculadora de requerimientos energéticos</h1>
+        <h1>Calculadora de Harris-Benedict</h1>
 
-        <label for="peso">Peso (kg):</label>
-        <input type="number" id="peso">
+        <p class="subtitulo">
+            Conoce tus necesidades energéticas diarias
+        </p>
 
-        <label for="altura">Altura (cm):</label>
-        <input type="number" id="altura">
-
-        <label for="edad">Edad (años):</label>
-        <input type="number" id="edad">
-
-        <p>Sexo:</p>
-
-        <input type="radio" name="sexo" id="mujer" value="mujer">
-        <label for="mujer">Mujer</label>
-
-        <input type="radio" name="sexo" id="hombre" value="hombre">
-        <label for="hombre">Hombre</label>
-
-        <label for="actividad">Actividad física:</label>
-
-        <select id="actividad">
-            <option value="1.2">Sedentaria</option>
-            <option value="1.375">Ligera</option>
-            <option value="1.55">Moderada</option>
-            <option value="1.725">Intensa</option>
-            <option value="1.9">Muy intensa</option>
+        <label for="sexo">Sexo</label>
+        <select id="sexo">
+            <option value="mujer">Mujer</option>
+            <option value="hombre">Hombre</option>
         </select>
 
-        <button onclick="calcularCalorias()">Calcular calorías</button>
+        <label for="peso">Peso (kg)</label>
+        <input type="number" id="peso" placeholder="Ejemplo: 60">
 
-        <p id="resultado"></p>
+        <label for="altura">Altura (cm)</label>
+        <input type="number" id="altura" placeholder="Ejemplo: 165">
+
+        <label for="edad">Edad (años)</label>
+        <input type="number" id="edad" placeholder="Ejemplo: 30">
+
+        <label for="actividad">Nivel de actividad física</label>
+
+        <select id="actividad">
+            <option value="1.2">Sedentario</option>
+            <option value="1.375">Actividad ligera</option>
+            <option value="1.55">Actividad moderada</option>
+            <option value="1.725">Actividad intensa</option>
+            <option value="1.9">Actividad muy intensa</option>
+        </select>
+
+        <button onclick="calcularCalorias()">
+            Calcular necesidades energéticas
+        </button>
+
+        <p id="error" aria-live="polite"></p>
+
+        <div id="resultado" aria-live="polite" hidden>
+
+            <div class="tarjeta tmb">
+                <h2>Tasa metabólica basal (TMB)</h2>
+                <p id="resultadoTMB" class="valor"></p>
+                <p>
+                    Energía estimada que utiliza tu organismo
+                    en reposo para mantener sus funciones vitales.
+                </p>
+            </div>
+
+            <div class="tarjeta get">
+                <h2>Gasto energético total (GET)</h2>
+                <p id="resultadoGET" class="valor"></p>
+                <p>
+                    Energía diaria estimada teniendo en cuenta
+                    tu nivel de actividad física.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="aviso">
+            Resultados estimados mediante la fórmula revisada
+            de Harris-Benedict. Esta herramienta está orientada
+            a adultos, no está adaptada al embarazo o la lactancia
+            y no sustituye una valoración nutricional individualizada.
+        </p>
+
+        <footer>
+            Desarrollado por Rocío Campos |
+            Desarrollo Web y Dietética
+        </footer>
 
     </div>
+
     <script src="script.js"></script>
 
 </body>
-
 </html>
